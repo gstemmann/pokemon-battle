@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pokémon Battle — Choose Your Pokémon</title>
+  <link href="https://fonts.googleapis.com/css?family=Press+Start+2P" rel="stylesheet">
+  <link href="https://unpkg.com/nes.css@2.3.0/css/nes.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="nes-container is-dark with-title">
+      <p class="title">Pokémon Battle</p>
+      <h1>Choose Your Pokémon!</h1>
+      <p>A little battle game made by Mr. Stemmann.</p>
+      <div class="mascots"><i class="nes-bulbasaur"></i><i class="nes-charmander"></i><i class="nes-squirtle"></i></div>
+    </header>
+    <section class="nes-container is-rounded is-dark">
+      <label for="text">Pokémon name or Pokédex number</label>
+      <div class="search-row">
+        <input class="nes-input is-dark" id="text" type="text" placeholder="pikachu" maxlength="30" autocomplete="off">
+        <button class="nes-btn is-warning" id="show" type="button">Show Pokémon</button>
+      </div>
+      <p class="examples">Try: pikachu, charizard, eevee, or 25</p>
+      <p id="error" role="alert" aria-live="polite"></p>
+      <div id="main-div">
+        <div id="photo-container"></div>
+        <div id="types"></div>
+        <div id="move-list"></div>
+      </div>
+      <div class="actions">
+        <a id="battle-link" class="nes-btn is-primary" href="battle.html" hidden>Battle!</a>
+        <button id="remove" class="nes-btn is-error" type="button">Clear selection</button>
+      </div>
+    </section>
+    <p class="footnote">Free fan-made classroom demo. Pokémon data and sprites from PokéAPI. Internet connection required.</p>
+  </main>
+  <script src="https://unpkg.com/axios@1.7.9/dist/axios.min.js"></script>
+  <script src="choose.js"></script>
+</body>
+</html>
