@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pokémon Battle — Arena</title>
+  <link href="https://fonts.googleapis.com/css?family=Press+Start+2P" rel="stylesheet">
+  <link href="https://unpkg.com/nes.css@2.3.0/css/nes.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="nes-container is-rounded is-dark"><h1>Battle Arena!</h1></header>
+    <section class="nes-container is-rounded is-dark">
+      <div class="fighters">
+        <div class="fighter">
+          <div id="hp1"></div>
+          <div id="userPokemon"></div>
+        </div>
+        <div class="fighter">
+          <div id="hp2"></div>
+          <div id="aiPokemon"></div>
+        </div>
+      </div>
+      <p id="comment" aria-live="polite">Choose an attack!</p>
+      <div class="moves" id="moves">
+        <button type="button" class="nes-btn is-primary" id="m0"></button>
+        <button type="button" class="nes-btn is-success" id="m1"></button>
+        <button type="button" class="nes-btn is-warning" id="m2"></button>
+        <button type="button" class="nes-btn is-error" id="m3"></button>
+      </div>
+      <div class="actions">
+        <button type="button" class="nes-btn is-success" id="again" hidden>Play again</button>
+        <a href="index.html" class="nes-btn">Choose new Pokémon</a>
+      </div>
+    </section>
+    <p class="footnote">Fan-made classroom demo. Battle damage is simplified and randomized.</p>
+  </main>
+  <script src="battle.js"></script>
+</body>
+</html>
